@@ -1,0 +1,20 @@
+[
+  {
+    "dataset": "MIND-small",
+    "source": "Official MIND website (https://msnews.github.io)",
+    "file_name": "MINDsmall_train.zip",
+    "file_size_bytes": 52955176,
+    "sha256": "c8fed55d4d598d15b1721fad2bdd8b0674aaf9b293d8117eb036702409a94073",
+    "download_date": "2026-12-24",
+    "licence": "Microsoft Research License Terms (reviewed, non-commercial research/educational use only)"
+  },
+  {
+    "dataset": "MIND-small",
+    "source": "Official MIND website (https://msnews.github.io)",
+    "file_name": "MINDsmall_dev.zip",
+    "file_size_bytes": 30947873,
+    "sha256": "027c279eb8b64c5c3b65125de88b4244967303846730ff597375762112678727",
+    "download_date": "2026-12-24",
+    "licence": "Microsoft Research License Terms (reviewed, non-commercial research/educational use only)"
+  }
+]
